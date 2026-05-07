@@ -10,4 +10,4 @@ En esta página podrás encontrar la inofrmación principal del repositorio
 
 > Recuerda que esto es una wiki
 
-![Imagen no encontrada](https://tenor.com/view/busquen-en-wikipedia-pues-no-se-ni-idea-buscalo-idk-gif-15307202)
+![Imagen no encontrada](https://media.tenor.com/eKRGaWIGJ0UAAAAM/wikipedia-spins.gif)
