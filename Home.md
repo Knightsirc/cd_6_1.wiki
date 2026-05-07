@@ -10,6 +10,4 @@ En esta página podrás encontrar la inofrmación principal del repositorio
 
 > Recuerda que esto es una wiki
 
-[Imagen no encontrada](
-<img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/c44041fb-0e17-44d4-b1f9-696d8343a604" />
-)
+[Imagen no encontrada](https://tenor.com/view/busquen-en-wikipedia-pues-no-se-ni-idea-buscalo-idk-gif-15307202)
